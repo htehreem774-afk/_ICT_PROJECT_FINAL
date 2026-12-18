@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sitemap | Tulip Garden</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f3f6ef; color: #354332; font-family: Georgia, serif; }
+    header { background: #e4ecdD; border-bottom: 1px solid #cbd7c2; padding: 25px 18px 18px; text-align: center; }
+    header h1 { margin: 0 0 8px; color: #526d48; font-size: clamp(27px, 4vw, 38px); }
+    header p { margin: 0; color: #66745e; font-size: 15px; }
+    nav { background: #9caf88; padding: 13px 10px; text-align: center; line-height: 2; }
+    nav a { color: #25472b; text-decoration: none; margin: 0 9px; font-size: 15px; white-space: nowrap; }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 1000px; margin: 38px auto; padding: 0 20px; }
+    .intro { text-align: center; margin-bottom: 30px; }
+    .intro h2 { color: #526d48; font-size: 27px; margin: 0 0 9px; }
+    .intro p { color: #65715f; line-height: 1.6; margin: 0; }
+    .tree { display: flex; flex-direction: column; align-items: center; }
+    .node { display: block; width: 100%; max-width: 245px; padding: 16px 18px; text-align: center; text-decoration: none; color: #344b32; background: #fff; border: 1px solid #cbd7c2; border-radius: 10px; box-shadow: 0 3px 10px rgba(50,70,45,.07); transition: .15s ease; }
+    .node:hover { background: #f8fbf5; border-color: #829b75; transform: translateY(-2px); }
+    .node strong { display: block; font-size: 17px; margin-bottom: 5px; }
+    .node small { color: #778271; font: 12px Arial, sans-serif; }
+    .home { background: #dce8d2; border: 2px solid #91a984; }
+    .stem { height: 27px; width: 2px; background: #9caf88; }
+    .branch { width: 80%; max-width: 790px; height: 2px; background: #9caf88; }
+    .pages { width: 100%; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; position: relative; }
+    .page-wrap { display: flex; flex-direction: column; align-items: center; }
+    .drop { height: 24px; width: 2px; background: #9caf88; }
+    .page-wrap .node { max-width: none; min-height: 90px; display: flex; flex-direction: column; justify-content: center; }
+    .footer-note { margin: 32px auto 0; max-width: 620px; text-align: center; padding: 18px; border: 1px dashed #a8b79d; border-radius: 10px; background: #edf2e8; color: #596653; line-height: 1.6; }
+    .footer-note a { color: #3d633d; font-weight: bold; }
+    footer { margin-top: 42px; background: #607b55; color: white; text-align: center; padding: 17px 12px; font: 14px Arial, sans-serif; }
+    footer p { margin: 5px; }
+    footer a { color: white; }
+    @media (max-width: 760px) {
+      .pages { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .branch { display: none; }
+      .page-wrap { border-top: 2px solid #9caf88; padding-top: 12px; }
+      .drop { display: none; }
+      .page-wrap .node { min-height: 82px; }
+    }
+    @media (max-width: 420px) { .pages { grid-template-columns: 1fr; } nav a { display: inline-block; margin: 0 7px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tulip Garden</h1>
+    <p>Explore our website</p>
+  </header>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a> |
+    <a href="about.html">About Us</a> |
+    <a href="tulips.html">Tulip Collection</a> |
+    <a href="shop.html">Flower Shop</a> |
+    <a href="care.html">Care Guide</a> |
+    <a href="contact.html">Contact</a>
+  </nav>
+  <main>
+    <section class="intro">
+      <h2>Website Sitemap</h2>
+      <p>This diagram shows the six main pages of Tulip Garden and how the website is organised.</p>
+    </section>
+    <section class="tree" aria-label="Website page hierarchy">
+      <a class="node home" href="index.html"><strong>Home</strong><small>index.html</small></a>
+      <div class="stem"></div>
+      <div class="branch"></div>
+      <div class="pages">
+        <div class="page-wrap"><div class="drop"></div><a class="node" href="about.html"><strong>About Us</strong><small>about.html</small></a></div>
+        <div class="page-wrap"><div class="drop"></div><a class="node" href="tulips.html"><strong>Tulip Collection</strong><small>tulips.html</small></a></div>
+        <div class="page-wrap"><div class="drop"></div><a class="node" href="shop.html"><strong>Flower Shop</strong><small>shop.html</small></a></div>
+        <div class="page-wrap"><div class="drop"></div><a class="node" href="care.html"><strong>Care Guide</strong><small>care.html</small></a></div>
+        <div class="page-wrap"><div class="drop"></div><a class="node" href="contact.html"><strong>Contact</strong><small>contact.html</small></a></div>
+      </div>
+    </section>
+    <div class="footer-note"><strong>Supporting page:</strong> <a href="sitemap.html">Sitemap</a> is linked from the footer on the main pages. It helps visitors view the website structure and is not counted as a seventh main content page.</div>
+  </main>
+  <footer>
+    <p>&copy; 2026 Tulip Garden. All Rights Reserved.</p>
+    <p>Flowers make every day a little brighter.</p>
+    <p><a href="sitemap.html">View Website Sitemap</a></p>
+  </footer>
+</body>
+</html>
